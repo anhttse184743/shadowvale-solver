@@ -2,8 +2,9 @@ name: ci
 
 on:
   push:
-    branches: [main, develop]
+    branches: [main, dev, develop]
   pull_request:
+  workflow_dispatch:
 
 jobs:
   test:
